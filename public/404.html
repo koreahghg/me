@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — 한국</title>
+    <link rel="icon" type="image/svg+xml" href="/me/favicon.svg" />
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
+    <style>
+      :root {
+        --bg: #fafaf9;
+        --fg: #141413;
+        --muted: #737373;
+        --line: #d4d4d4;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111110;
+          --fg: #ecece8;
+          --muted: #a3a3a3;
+          --line: #404040;
+        }
+      }
+      html.dark {
+        --bg: #111110;
+        --fg: #ecece8;
+        --muted: #a3a3a3;
+        --line: #404040;
+      }
+      html.light {
+        --bg: #fafaf9;
+        --fg: #141413;
+        --muted: #737373;
+        --line: #d4d4d4;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: "Pretendard Variable", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        text-align: center;
+      }
+      .wrap {
+        max-width: 340px;
+      }
+      .mark {
+        width: 28px;
+        height: 28px;
+        margin: 0 auto 24px;
+        display: block;
+      }
+      h1 {
+        font-size: 15px;
+        font-weight: 500;
+        letter-spacing: -0.015em;
+      }
+      p {
+        margin-top: 10px;
+        font-size: 13.5px;
+        line-height: 1.6;
+        color: var(--muted);
+      }
+      a {
+        display: inline-block;
+        margin-top: 28px;
+        font-size: 13.5px;
+        color: var(--muted);
+        text-decoration: underline;
+        text-decoration-color: var(--line);
+        text-underline-offset: 4px;
+        transition: color 0.15s ease, text-decoration-color 0.15s ease;
+      }
+      a:hover {
+        color: var(--fg);
+        text-decoration-color: var(--fg);
+      }
+    </style>
+    <script>
+      (function () {
+        try {
+          const saved = localStorage.getItem('theme');
+          if (saved === 'dark') document.documentElement.classList.add('dark');
+          if (saved === 'light') document.documentElement.classList.add('light');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="wrap">
+      <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <defs>
+          <clipPath id="u"><polygon points="0,0 60,0 0,60" /></clipPath>
+          <clipPath id="l"><polygon points="64,4 64,64 4,64" /></clipPath>
+        </defs>
+        <circle cx="29" cy="29" r="20" fill="currentColor" clip-path="url(#u)" />
+        <circle cx="35" cy="35" r="20" fill="currentColor" clip-path="url(#l)" />
+      </svg>
+      <h1>페이지를 찾을 수 없습니다.</h1>
+      <p>The page you are looking for does not exist or has been moved.</p>
+      <a href="/me/">돌아가기</a>
+    </div>
+  </body>
+</html>

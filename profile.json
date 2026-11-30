@@ -1,0 +1,184 @@
+{
+  "name": "한국",
+  "nameEn": "Han Guk",
+  "role": "Product Engineer | Frontend",
+  "roleEn": "Product Engineer | Frontend",
+  "bio": "쓰는 사람이 편한 화면을 만드는 Product Engineer 한국입니다.",
+  "bioEn": "Hi, I'm Han Guk, a product engineer who builds interfaces that feel easy to use.",
+  "location": "Gwangju",
+  "timezone": "Asia/Seoul",
+  "email": "dev.koreahghg@gmail.com",
+  "avatarUrl": "",
+  "links": [
+    {
+      "order": 1,
+      "enabled": true,
+      "label": "포트폴리오",
+      "labelEn": "Portfolio",
+      "url": ""
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "label": "이력서",
+      "labelEn": "Resume",
+      "url": ""
+    },
+    {
+      "order": 3,
+      "enabled": true,
+      "label": "블로그",
+      "labelEn": "Blog",
+      "url": ""
+    }
+  ],
+  "socials": [
+    {
+      "order": 1,
+      "enabled": false,
+      "platform": "github",
+      "label": "GitHub",
+      "url": ""
+    },
+    {
+      "order": 2,
+      "enabled": false,
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": ""
+    },
+    {
+      "order": 3,
+      "enabled": false,
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": ""
+    },
+    {
+      "order": 4,
+      "enabled": false,
+      "platform": "x",
+      "label": "X",
+      "url": "https://x.com"
+    },
+    {
+      "order": 5,
+      "enabled": false,
+      "platform": "youtube",
+      "label": "YouTube",
+      "url": "https://youtube.com"
+    },
+    {
+      "order": 6,
+      "enabled": false,
+      "platform": "threads",
+      "label": "Threads",
+      "url": "https://threads.net"
+    },
+    {
+      "order": 7,
+      "enabled": false,
+      "platform": "tiktok",
+      "label": "TikTok",
+      "url": "https://tiktok.com"
+    },
+    {
+      "order": 8,
+      "enabled": false,
+      "platform": "discord",
+      "label": "Discord",
+      "url": "https://discord.com"
+    },
+    {
+      "order": 9,
+      "enabled": false,
+      "platform": "spotify",
+      "label": "Spotify",
+      "url": "https://open.spotify.com"
+    },
+    {
+      "order": 10,
+      "enabled": false,
+      "platform": "notion",
+      "label": "Notion",
+      "url": "https://notion.so"
+    },
+    {
+      "order": 11,
+      "enabled": false,
+      "platform": "figma",
+      "label": "Figma",
+      "url": "https://figma.com"
+    },
+    {
+      "order": 12,
+      "enabled": false,
+      "platform": "velog",
+      "label": "Velog",
+      "url": "https://velog.io"
+    },
+    {
+      "order": 13,
+      "enabled": false,
+      "platform": "tistory",
+      "label": "Tistory",
+      "url": "https://tistory.com"
+    },
+    {
+      "order": 14,
+      "enabled": false,
+      "platform": "naverblog",
+      "label": "Naver Blog",
+      "url": "https://blog.naver.com"
+    },
+    {
+      "order": 15,
+      "enabled": false,
+      "platform": "kakao",
+      "label": "KakaoTalk",
+      "url": "https://open.kakao.com"
+    },
+    {
+      "order": 16,
+      "enabled": false,
+      "platform": "telegram",
+      "label": "Telegram",
+      "url": "https://t.me"
+    },
+    {
+      "order": 17,
+      "enabled": false,
+      "platform": "medium",
+      "label": "Medium",
+      "url": "https://medium.com"
+    },
+    {
+      "order": 18,
+      "enabled": false,
+      "platform": "dribbble",
+      "label": "Dribbble",
+      "url": "https://dribbble.com"
+    },
+    {
+      "order": 19,
+      "enabled": false,
+      "platform": "behance",
+      "label": "Behance",
+      "url": "https://behance.net"
+    },
+    {
+      "order": 20,
+      "enabled": false,
+      "platform": "twitch",
+      "label": "Twitch",
+      "url": "https://twitch.tv"
+    },
+    {
+      "order": 21,
+      "enabled": false,
+      "platform": "mail",
+      "label": "Email",
+      "url": "mailto:dev.koreahghg@gmail.com"
+    }
+  ]
+}

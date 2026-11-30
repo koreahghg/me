@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0C0C0B" />
+  <defs>
+    <clipPath id="upper">
+      <polygon points="0,0 60,0 0,60" />
+    </clipPath>
+    <clipPath id="lower">
+      <polygon points="64,4 64,64 4,64" />
+    </clipPath>
+  </defs>
+  <circle cx="29" cy="29" r="16" fill="#FAFAF9" clip-path="url(#upper)" />
+  <circle cx="35" cy="35" r="16" fill="#FAFAF9" clip-path="url(#lower)" />
+</svg>

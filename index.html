@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>한국 — Product Engineer | Frontend</title>
+    <meta name="description" content="쓰는 사람이 편한 화면을 만드는 Product Engineer 한국입니다." />
+    <meta name="theme-color" content="#111110" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="한국" />
+    <meta property="og:url" content="https://koreahghg.github.io/me/" />
+    <meta property="og:title" content="한국 — Product Engineer | Frontend" />
+    <meta property="og:description" content="쓰는 사람이 편한 화면을 만드는 Product Engineer 한국입니다." />
+    <meta property="og:image" content="https://koreahghg.github.io/me/og.png?v=1" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="한국 — Product Engineer | Frontend" />
+
+    <!-- Twitter / Discord Large Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="한국 — Product Engineer | Frontend" />
+    <meta name="twitter:description" content="쓰는 사람이 편한 화면을 만드는 Product Engineer 한국입니다." />
+    <meta name="twitter:image" content="https://koreahghg.github.io/me/og.png?v=2" />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
+    <script>
+      (function () {
+        try {
+          const saved = localStorage.getItem('theme');
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const isDark = saved === 'dark' || (!saved && prefersDark);
+          document.documentElement.classList.toggle('dark', isDark);
+          document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#fafaf9] text-[#141413] antialiased selection:bg-neutral-900 selection:text-white dark:bg-[#111110] dark:text-[#ecece8] dark:selection:bg-white dark:selection:text-neutral-950">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
