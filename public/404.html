@@ -5,17 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>404 — 한국</title>
     <link rel="icon" type="image/svg+xml" href="/me/favicon.svg" />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <style>
-      :root { --paper:#f2f2ec; --ink:#1b1f1a; --sub:#6b7064; --ok:#1a7f37; --err:#cf222e; }
-      @media (prefers-color-scheme: dark) { :root { --paper:#0c0e0c; --ink:#d6dbd2; --sub:#6a7366; --ok:#7ee787; --err:#ff7b72; } }
-      html.dark { --paper:#0c0e0c; --ink:#d6dbd2; --sub:#6a7366; --ok:#7ee787; --err:#ff7b72; }
-      html.light { --paper:#f2f2ec; --ink:#1b1f1a; --sub:#6b7064; --ok:#1a7f37; --err:#cf222e; }
+      :root { --paper:#fafaf9; --ink:#18181b; --sub:#78787f; --rule:#e7e7e4; }
+      @media (prefers-color-scheme: dark) { :root { --paper:#111112; --ink:#ededee; --sub:#8c8c93; --rule:#262629; } }
+      html.dark { --paper:#111112; --ink:#ededee; --sub:#8c8c93; --rule:#262629; }
+      html.light { --paper:#fafaf9; --ink:#18181b; --sub:#78787f; --rule:#e7e7e4; }
       * { box-sizing:border-box; margin:0; padding:0; }
-      body { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; background:var(--paper); color:var(--ink); font:14px/1.8 "JetBrains Mono", ui-monospace, monospace; -webkit-font-smoothing:antialiased; }
-      .g { color:var(--ok); } .s { color:var(--sub); } .e { color:var(--err); }
-      a { color:var(--ink); text-decoration:underline; text-underline-offset:4px; text-decoration-color:var(--sub); }
-      a:hover { color:var(--ok); text-decoration-color:var(--ok); }
+      body { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; background:var(--paper); color:var(--ink); font-family:"Pretendard Variable",-apple-system,system-ui,sans-serif; -webkit-font-smoothing:antialiased; text-align:center; word-break:keep-all; }
+      .code { font-size:13px; color:var(--sub); }
+      h1 { margin-top:10px; font-size:20px; font-weight:700; letter-spacing:-.02em; }
+      p { margin-top:8px; font-size:14.5px; line-height:1.7; color:var(--sub); }
+      a { display:inline-block; margin-top:28px; font-size:14px; font-weight:500; color:var(--ink); text-decoration:underline; text-decoration-color:var(--rule); text-underline-offset:4px; }
+      a:hover { text-decoration-color:var(--ink); }
     </style>
     <script>
       try { const t = localStorage.getItem('theme'); if (t) document.documentElement.classList.add(t === 'dark' ? 'dark' : 'light'); } catch (e) {}
@@ -23,11 +25,10 @@
   </head>
   <body>
     <div>
-      <div><span class="g">hanguk@me</span><span class="s">:~$</span> cd <span id="p"></span></div>
-      <div class="e">cd: no such file or directory (404)</div>
-      <div class="s">페이지를 찾을 수 없습니다.</div>
-      <div style="margin-top:20px"><span class="g">hanguk@me</span><span class="s">:~$</span> <a href="/me/">cd ~</a></div>
+      <div class="code">404</div>
+      <h1>페이지를 찾을 수 없습니다</h1>
+      <p>주소가 바뀌었거나 없는 페이지예요.</p>
+      <a href="/me/">홈으로</a>
     </div>
-    <script>document.getElementById('p').textContent = location.pathname.replace(/^/me/, '') || '/';</script>
   </body>
 </html>

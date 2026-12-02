@@ -4,7 +4,7 @@
 
 @theme {
   --font-sans: "Pretendard Variable", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", "Pretendard Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 @theme inline {
@@ -13,60 +13,39 @@
   --color-ink: var(--ink);
   --color-sub: var(--sub);
   --color-rule: var(--rule);
-  --color-accent: var(--accent);
-  --color-ok: var(--ok);
-  --color-warn: var(--warn);
-  --color-err: var(--err);
 }
 
 :root {
-  --paper: #f2f2ec;
-  --raised: #e9e9e1;
-  --ink: #1b1f1a;
-  --sub: #6b7064;
-  --rule: #d3d4ca;
-  --accent: #1a7f37;
-  --ok: #1a7f37;
-  --warn: #9a6700;
-  --err: #cf222e;
+  --paper: #fafaf9;
+  --raised: #ffffff;
+  --ink: #18181b;
+  --sub: #78787f;
+  --rule: #e7e7e4;
 }
 
 .dark {
-  --paper: #0c0e0c;
-  --raised: #151815;
-  --ink: #d6dbd2;
-  --sub: #6a7366;
-  --rule: #232823;
-  --accent: #7ee787;
-  --ok: #7ee787;
-  --warn: #e3b341;
-  --err: #ff7b72;
+  --paper: #111112;
+  --raised: #19191b;
+  --ink: #ededee;
+  --sub: #8c8c93;
+  --rule: #262629;
 }
 
 @layer base {
   html {
-    font-family: var(--font-mono);
-    scroll-behavior: smooth;
+    font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 }
 
-/* 부팅 로그처럼 한 줄씩 '탁' 나타나기 */
-@keyframes boot {
-  from { visibility: hidden; }
-  to { visibility: visible; }
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
 }
-.boot {
-  animation: boot 0s steps(1) both;
-}
-@keyframes blink {
-  50% { opacity: 0; }
-}
-.cursor-blink {
-  animation: blink 1.1s steps(1) infinite;
+.fade-in {
+  animation: fade-in 0.5s ease-out both;
 }
 @media (prefers-reduced-motion: reduce) {
-  .boot { animation: none; }
-  .cursor-blink { animation: none; }
+  .fade-in { animation: none; }
 }

@@ -68,7 +68,7 @@ export function ThemeToggle() {
       title="Shortcut: D"
       className="cursor-pointer transition-colors hover:text-ink"
     >
-      {theme === 'dark' ? 'White' : 'Dark'}
+      {theme === 'dark' ? 'Light' : 'Dark'}
     </button>
   )
 }
