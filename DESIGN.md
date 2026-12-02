@@ -1,34 +1,32 @@
 # DESIGN.md
 
-개인 링크 허브(`koreahghg.github.io/me`)의 디자인 원칙과 시스템 가이드입니다.
-추후 수정이나 기능 추가 시 이 문서의 톤과 제약을 유지합니다.
+개인 링크 허브(`koreahghg.github.io/me`)의 디자인 가이드입니다. 수정하거나 기능을 더할 때 이 톤을 유지합니다.
 
-## 1. 핵심 미학 (Aesthetic Direction)
-- **극단적 절제 & 타이포그래피 중심**: 장식, 카드 박스, 그라데이션 글로우, 그림자, 배지(`HOT`, `NEW`)를 배제하고 여백·타이포그래피·정렬만으로 완성도를 만듭니다.
-- **Anti-AI-Slop 원칙**:
-  - 둥근 사각형 아이콘 박스 + 제목/부제목 + 우측 `↗` 화살표 리스트 금지
-  - 알약형(pill) 세그먼트 토글, 떠다니는 원형 버튼, 펄스(ping) 상태 점 금지
-  - 도트 패턴·메쉬 그라데이션·유리 질감(glassmorphism) 금지
+## 1. 콘셉트
+- **터미널 / 서버 콘솔**: 프롬프트(`hanguk@me:~$`) 뒤에 명령어(`whoami`, `ls`, `mail`)를 쓰고, 그 결과로 내용을 보여줍니다.
+- **보기 편하게**: 부팅 로그, 상태 표 같은 장식은 넣지 않습니다. 이름 · 링크 · 연락처 · 입력 프롬프트만 둡니다.
 
-## 2. 컬러 시스템 (Monochrome Only)
-- **White Mode**: 배경 `#fafaf9`, 본문 `#141413`, 보조 `#737373`, 구분선 `neutral-200/70`
-- **Dark Mode**: 배경 `#111110`, 본문 `#ecece8`, 보조 `#a3a3a3`, 구분선 `neutral-800/70`
-- **테마 전환**: 전환 프레임 동안 transition을 일시 비활성화하여 배경·텍스트·구분선이 한 프레임에 동시 전환되도록 유지합니다.
+## 2. 컬러
+- 토큰은 `src/index.css`의 `--paper / --raised / --ink / --sub / --rule / --ok / --warn / --err`.
+- 다크: 배경 `#0c0e0c`, 글자 `#d6dbd2`, 강조 초록 `#7ee787`
+- 라이트: 배경 `#f2f2ec`, 글자 `#1b1f1a`, 강조 초록 `#1a7f37`
+- 강조색은 초록 하나만 씁니다. `warn`/`err`는 명령어 결과 메시지에서만 씁니다.
 
-## 3. 타이포그래피 & 레이아웃
-- **폰트**: `Pretendard Variable` (한글) + `Plus Jakarta Sans` (영문) + `JetBrains Mono` (시각/이메일 등 모노)
-- **레이아웃**: 단일 중앙 컬럼(`max-w-[480px]`) 고정. PC에서도 2열 대시보드로 쪼개지 않고 여백과 폰트 크기만 미세하게 스케일링합니다.
-- **링크 목록**: 큰 타이포(`26px` / PC `32px`, `tracking-[-0.03em]`), 호버 시 나머지 항목을 `opacity-25`로 흐리게 처리하는 Focus Dim 인터랙션.
-- **푸터**: 좌측 소셜/Gmail 모노크롬 브랜드 로고, 우측 `Gwangju HH:mm` (가운뎃점 없이 공백 구분).
+## 3. 타이포
+- 기본은 `JetBrains Mono`, 한글은 `Pretendard Variable`로 대체됩니다.
+- 이름과 링크 제목, 소개 문장은 `font-sans`(Pretendard)로 읽기 쉽게.
+- 한글 줄바꿈은 `break-keep`.
 
-## 4. 브랜드 심볼 & 에셋
-- **심볼**: 글자 없는 기하학 사선 분할 원(Offset Split-Circle)
-- **파비콘**: `public/favicon.svg`, `public/favicon-32x32.png`, `public/apple-touch-icon.png`
-- **OG 임베드**: `public/og.png` (`1200×630`, `#0C0C0B` 배경 중앙에 심볼 + 이름 + 직군만 배치)
+## 4. 인터랙션
+- 숫자키 1–9: 링크 열기 · ↑↓/jk: 선택 · Enter: 열기 · `/`: 입력창 · D: 테마
+- 입력창 명령: `help, whoami, ls, open <n>, mail, theme, lang, clear`
+- 주소가 빈 링크를 열면 `[ WARN ] ... inactive` 메시지를 출력합니다.
 
-## 5. 예외 & 404 화면
-- 링크가 비어 있거나(`url: ""`) 잘못된 경로(`/me/...`)로 접근 시, 중앙 정렬된 심볼 + 짧은 안내 문구 + 밑줄 `돌아가기` 링크로 구성된 미니멀 Not Found 화면을 표시합니다.
+## 5. 에셋
+- 파비콘: `>_` 심볼 (`public/favicon.svg`, `favicon-32x32.png`, `apple-touch-icon.png`)
+- OG: `public/og.png` (1200×630, 다크 배경에 `whoami` 프롬프트 + 이름 + 직군)
+- 404: `public/404.html`, 터미널 `cd: no such file or directory` 형식
 
-## 6. 데이터 관리
-- 모든 프로필·링크·소셜 설정은 루트 `profile.json` 한 파일에서 관리합니다.
-- `links`와 `socials` 모두 `enabled` (`true`/`false`)와 `order` (숫자 정렬)를 지원합니다.
+## 6. 데이터
+- 프로필 · 링크 · 소셜은 루트 `profile.json` 한 파일에서 관리합니다.
+- `links`/`socials`는 `enabled`(표시 여부)와 `order`(정렬)를 지원합니다.

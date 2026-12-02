@@ -5,114 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>404 — 한국</title>
     <link rel="icon" type="image/svg+xml" href="/me/favicon.svg" />
-    <link
-      rel="stylesheet"
-      as="style"
-      crossorigin
-      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <style>
-      :root {
-        --bg: #fafaf9;
-        --fg: #141413;
-        --muted: #737373;
-        --line: #d4d4d4;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #111110;
-          --fg: #ecece8;
-          --muted: #a3a3a3;
-          --line: #404040;
-        }
-      }
-      html.dark {
-        --bg: #111110;
-        --fg: #ecece8;
-        --muted: #a3a3a3;
-        --line: #404040;
-      }
-      html.light {
-        --bg: #fafaf9;
-        --fg: #141413;
-        --muted: #737373;
-        --line: #d4d4d4;
-      }
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-      body {
-        min-height: 100vh;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 24px;
-        background: var(--bg);
-        color: var(--fg);
-        font-family: "Pretendard Variable", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-        -webkit-font-smoothing: antialiased;
-        text-align: center;
-      }
-      .wrap {
-        max-width: 340px;
-      }
-      .mark {
-        width: 28px;
-        height: 28px;
-        margin: 0 auto 24px;
-        display: block;
-      }
-      h1 {
-        font-size: 15px;
-        font-weight: 500;
-        letter-spacing: -0.015em;
-      }
-      p {
-        margin-top: 10px;
-        font-size: 13.5px;
-        line-height: 1.6;
-        color: var(--muted);
-      }
-      a {
-        display: inline-block;
-        margin-top: 28px;
-        font-size: 13.5px;
-        color: var(--muted);
-        text-decoration: underline;
-        text-decoration-color: var(--line);
-        text-underline-offset: 4px;
-        transition: color 0.15s ease, text-decoration-color 0.15s ease;
-      }
-      a:hover {
-        color: var(--fg);
-        text-decoration-color: var(--fg);
-      }
+      :root { --paper:#f2f2ec; --ink:#1b1f1a; --sub:#6b7064; --ok:#1a7f37; --err:#cf222e; }
+      @media (prefers-color-scheme: dark) { :root { --paper:#0c0e0c; --ink:#d6dbd2; --sub:#6a7366; --ok:#7ee787; --err:#ff7b72; } }
+      html.dark { --paper:#0c0e0c; --ink:#d6dbd2; --sub:#6a7366; --ok:#7ee787; --err:#ff7b72; }
+      html.light { --paper:#f2f2ec; --ink:#1b1f1a; --sub:#6b7064; --ok:#1a7f37; --err:#cf222e; }
+      * { box-sizing:border-box; margin:0; padding:0; }
+      body { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; background:var(--paper); color:var(--ink); font:14px/1.8 "JetBrains Mono", ui-monospace, monospace; -webkit-font-smoothing:antialiased; }
+      .g { color:var(--ok); } .s { color:var(--sub); } .e { color:var(--err); }
+      a { color:var(--ink); text-decoration:underline; text-underline-offset:4px; text-decoration-color:var(--sub); }
+      a:hover { color:var(--ok); text-decoration-color:var(--ok); }
     </style>
     <script>
-      (function () {
-        try {
-          const saved = localStorage.getItem('theme');
-          if (saved === 'dark') document.documentElement.classList.add('dark');
-          if (saved === 'light') document.documentElement.classList.add('light');
-        } catch (e) {}
-      })();
+      try { const t = localStorage.getItem('theme'); if (t) document.documentElement.classList.add(t === 'dark' ? 'dark' : 'light'); } catch (e) {}
     </script>
   </head>
   <body>
-    <div class="wrap">
-      <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-        <defs>
-          <clipPath id="u"><polygon points="0,0 60,0 0,60" /></clipPath>
-          <clipPath id="l"><polygon points="64,4 64,64 4,64" /></clipPath>
-        </defs>
-        <circle cx="29" cy="29" r="20" fill="currentColor" clip-path="url(#u)" />
-        <circle cx="35" cy="35" r="20" fill="currentColor" clip-path="url(#l)" />
-      </svg>
-      <h1>페이지를 찾을 수 없습니다.</h1>
-      <p>The page you are looking for does not exist or has been moved.</p>
-      <a href="/me/">돌아가기</a>
+    <div>
+      <div><span class="g">hanguk@me</span><span class="s">:~$</span> cd <span id="p"></span></div>
+      <div class="e">cd: no such file or directory (404)</div>
+      <div class="s">페이지를 찾을 수 없습니다.</div>
+      <div style="margin-top:20px"><span class="g">hanguk@me</span><span class="s">:~$</span> <a href="/me/">cd ~</a></div>
     </div>
+    <script>document.getElementById('p').textContent = location.pathname.replace(/^/me/, '') || '/';</script>
   </body>
 </html>

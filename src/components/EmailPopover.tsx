@@ -60,21 +60,22 @@ export function EmailPopover({ email, lang }: EmailPopoverProps) {
         title={email}
         aria-expanded={open}
         aria-haspopup="menu"
-        className="flex cursor-pointer items-center text-neutral-400 transition-colors hover:text-neutral-950 dark:text-neutral-500 dark:hover:text-neutral-100"
+        className="flex cursor-pointer items-center gap-2 text-[14px] text-ink underline decoration-rule underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
       >
-        <GmailLogo className="h-[18px] w-[18px]" />
+        <GmailLogo className="h-[15px] w-[15px] text-sub" />
+        <span>{email}</span>
       </button>
 
       {open && (
         <div
           role="menu"
-          className="absolute bottom-full left-0 z-30 mb-3 w-56 border border-neutral-200 bg-[#fafaf9] py-1 text-[13px] shadow-[0_8px_24px_-12px_rgba(0,0,0,0.18)] dark:border-neutral-800 dark:bg-[#161615] dark:shadow-none"
+          className="absolute bottom-full left-0 z-30 mb-3 w-56 border border-rule bg-raised py-1 text-[13px]"
         >
-          <div className="truncate px-3.5 py-2 font-mono text-[11.5px] text-neutral-400 dark:text-neutral-500">
+          <div className="truncate px-3.5 py-2 font-mono text-[11.5px] text-sub">
             {email}
           </div>
 
-          <div className="mb-1 border-t border-neutral-200/80 dark:border-neutral-800" />
+          <div className="mb-1 border-t border-rule" />
 
           <a
             role="menuitem"
@@ -82,29 +83,29 @@ export function EmailPopover({ email, lang }: EmailPopoverProps) {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setOpen(false)}
-            className="flex items-center justify-between px-3.5 py-2 text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-neutral-950 dark:text-neutral-300 dark:hover:bg-neutral-800/80 dark:hover:text-white"
+            className="flex items-center justify-between px-3.5 py-2 text-ink transition-colors hover:bg-paper hover:text-accent"
           >
             <span>{lang === 'en' ? 'Compose in Gmail' : 'Gmail로 바로 쓰기'}</span>
-            <span className="text-[11px] text-neutral-400">↗</span>
+            <span className="text-[11px] text-sub">↗</span>
           </a>
 
           <a
             role="menuitem"
             href={`mailto:${email}`}
             onClick={() => setOpen(false)}
-            className="flex items-center justify-between px-3.5 py-2 text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-neutral-950 dark:text-neutral-300 dark:hover:bg-neutral-800/80 dark:hover:text-white"
+            className="flex items-center justify-between px-3.5 py-2 text-ink transition-colors hover:bg-paper hover:text-accent"
           >
             <span>{lang === 'en' ? 'Open Mail app' : '메일 앱으로 열기'}</span>
-            <span className="text-[11px] text-neutral-400">↗</span>
+            <span className="text-[11px] text-sub">↗</span>
           </a>
 
-          <div className="my-1 border-t border-neutral-200/80 dark:border-neutral-800" />
+          <div className="my-1 border-t border-rule" />
 
           <button
             role="menuitem"
             type="button"
             onClick={copyEmail}
-            className="flex w-full cursor-pointer items-center justify-between px-3.5 py-2 text-left text-neutral-700 transition-colors hover:bg-neutral-100 hover:text-neutral-950 dark:text-neutral-300 dark:hover:bg-neutral-800/80 dark:hover:text-white"
+            className="flex w-full cursor-pointer items-center justify-between px-3.5 py-2 text-left text-ink transition-colors hover:bg-paper hover:text-accent"
           >
             <span>
               {copied

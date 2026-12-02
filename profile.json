@@ -13,22 +13,29 @@
     {
       "order": 1,
       "enabled": true,
+      "label": "블로그",
+      "labelEn": "Blog",
+      "url": "https://koreahghg.tistory.com/"
+    },
+    {
+      "order": 2,
+      "enabled": true,
+      "label": "GitHub",
+      "labelEn": "GitHub",
+      "url": "https://github.com/koreahghg"
+    },
+    {
+      "order": 3,
+      "enabled": false,
       "label": "포트폴리오",
       "labelEn": "Portfolio",
       "url": ""
     },
     {
-      "order": 2,
-      "enabled": true,
+      "order": 4,
+      "enabled": false,
       "label": "이력서",
       "labelEn": "Resume",
-      "url": ""
-    },
-    {
-      "order": 3,
-      "enabled": true,
-      "label": "블로그",
-      "labelEn": "Blog",
       "url": ""
     }
   ],
@@ -38,7 +45,7 @@
       "enabled": false,
       "platform": "github",
       "label": "GitHub",
-      "url": ""
+      "url": "https://github.com/koreahghg"
     },
     {
       "order": 2,
@@ -122,7 +129,7 @@
       "enabled": false,
       "platform": "tistory",
       "label": "Tistory",
-      "url": "https://tistory.com"
+      "url": "https://koreahghg.tistory.com/"
     },
     {
       "order": 14,

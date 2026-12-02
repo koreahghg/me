@@ -66,7 +66,7 @@ export function ThemeToggle() {
       type="button"
       onClick={toggle}
       title="Shortcut: D"
-      className="cursor-pointer text-[13px] text-neutral-400 transition-colors hover:text-neutral-900 dark:text-neutral-500 dark:hover:text-neutral-100"
+      className="cursor-pointer transition-colors hover:text-ink"
     >
       {theme === 'dark' ? 'White' : 'Dark'}
     </button>
